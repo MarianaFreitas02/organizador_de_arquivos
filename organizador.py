@@ -10,6 +10,7 @@ regras = {
     "Imagens": [".jpg", ".jpeg", ".png", ".gif", ".bmp"],
     "Documentos": [".pdf", ".docx", ".txt", ".xlsx", ".pptx"],
     "Executaveis": [".exe", ".msi", ".bat"],
+    "Code": [".py", ".js", ".html"],
     "Zipados": [".zip", ".rar", ".7z"]
 }
 
